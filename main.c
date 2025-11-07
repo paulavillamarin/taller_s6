@@ -16,8 +16,18 @@ void Registro() {
     nombre[strcspn(nombre, "\n")] = 0;
     printf("Ingrese cantidad inicial en stock: ");
     scanf("%d", &stock);
-    printf("Ingrese precio unitario: ");
-    scanf("%f", &precio);
+    do{    
+    printf("Ingrese la cantidad en stock:\n");
+    scanf("%d", &stock);
+
+   if(stock<0){
+    printf("Ingrese un valor que no sea negativo y no sea 0\n");}
+    else  {    printf("Ingrese el precio del producto:\n");
+    scanf("%f", &precio);}
+
+    if(precio<0){
+    printf("Ingrese un valor que no sea negativo y no sea 0\n");}
+      } while(precio<0 || stock<0);
 }
 
 void Menu() {
